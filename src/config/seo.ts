@@ -1,8 +1,9 @@
 import { t } from '../i18n';
-import { DISCORD_URL, SITE_DOMAIN as INDEXNOW_HOST_NAME } from './site';
+import { DISCORD_URL, SITE_DOMAIN as INDEXNOW_HOST_NAME, SITE_URL } from './site';
 import { getPageSeoEntry } from './pageSeo';
 
-export const SITE_ORIGIN = `https://${t.site.domain}`;
+/** Canonical origin — always from site.ts (never drift from i18n copy). */
+export const SITE_ORIGIN = SITE_URL;
 
 export const DEFAULT_OG_IMAGE = '/images/blog/showcase-street-fight-og.webp';
 

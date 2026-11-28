@@ -3,6 +3,7 @@ import "@/styles/starwind.css";
 import { t } from '../i18n';
 import {
   RSS_FEED_PATH,
+  SITE_ORIGIN,
   TWITTER_CREATOR,
   TWITTER_SITE,
   canonicalUrl,
@@ -85,9 +86,9 @@ const robotsContent = noindex
       rel="alternate"
       type="application/rss+xml"
       title={`${t.site.name} Blog RSS`}
-      href={RSS_FEED_PATH}
+      href={`${SITE_ORIGIN}${RSS_FEED_PATH}`}
     />
-    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap-index.xml" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href={`${SITE_ORIGIN}/sitemap-index.xml`} />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />

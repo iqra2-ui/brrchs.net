@@ -100,7 +100,41 @@ if (!fs.existsSync(sitemapIndexPath)) {
     else if (hasForum) fail('sitemap.xml and robots.txt', 'sitemap still lists /forum/ URLs');
     else if (hasLegacyProducts) fail('sitemap.xml and robots.txt', 'sitemap lists noindex legacy product URLs');
     else ok(`sitemap index + children OK (${requiredSitemapUrls.length} core URLs checked)`);
+
+    const allLocs = [...urlSource.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    const badScheme = allLocs.filter((loc) => !loc.startsWith('https://buyrobruncheats.net/'));
+    const httpLocs = allLocs.filter((loc) => loc.startsWith('http://'));
+    if (httpLocs.length) fail('sitemap HTTPS', `http loc(s): ${httpLocs.slice(0, 5).join(', ')}`);
+    else if (badScheme.length) fail('sitemap HTTPS', `non-canonical host loc(s): ${badScheme.slice(0, 5).join(', ')}`);
+    else ok(`sitemap HTTPS: ${allLocs.length} locs on https://buyrobruncheats.net/`);
   }
+}
+
+// Domain hygiene: robots, llms, sitemaps, homepage head must stay on .net HTTPS
+{
+  const robots = fs.existsSync(robotsPath) ? read(robotsPath) : '';
+  const llmsPath = path.join(dist, 'llms.txt');
+  const llms = fs.existsSync(llmsPath) ? read(llmsPath) : '';
+  const homeHtml = path.join(dist, 'index.html');
+  const home = fs.existsSync(homeHtml) ? read(homeHtml) : '';
+  const smBlob = [
+    fs.existsSync(sitemapIndexPath) ? read(sitemapIndexPath) : '',
+    fs.existsSync(sitemapPagesPath) ? read(sitemapPagesPath) : '',
+    fs.existsSync(sitemapBlogPath) ? read(sitemapBlogPath) : '',
+  ].join('\n');
+
+  const orgHits = [robots, llms, smBlob, home].filter((t) => /buyrobruncheats\.org/i.test(t));
+  if (orgHits.length) fail('domain hygiene', 'buyrobruncheats.org leftover in robots/llms/sitemap/home');
+  else if (!/https:\/\/buyrobruncheats\.net\//.test(llms)) fail('domain hygiene', 'llms.txt missing https://buyrobruncheats.net/');
+  else if (!/rel="canonical"\s+href="https:\/\/buyrobruncheats\.net\/"/.test(home)) {
+    fail('domain hygiene', 'homepage canonical missing/incorrect');
+  } else if (!/hreflang="en"\s+href="https:\/\/buyrobruncheats\.net\/"/.test(home)) {
+    fail('domain hygiene', 'homepage hreflang en missing/incorrect');
+  } else if (!/hreflang="x-default"\s+href="https:\/\/buyrobruncheats\.net\/"/.test(home)) {
+    fail('domain hygiene', 'homepage hreflang x-default missing/incorrect');
+  } else if (!/href="https:\/\/buyrobruncheats\.net\/sitemap-index\.xml"/.test(home)) {
+    fail('domain hygiene', 'homepage sitemap link must be absolute HTTPS');
+  } else ok('domain hygiene: robots/llms/canonical/hreflang/sitemap HTTPS .net');
 }
 
 // 3) Affiliate / store links

@@ -40,6 +40,10 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
   }
 
   const canonical = new URL(item.url);
+  canonical.protocol = 'https:';
+  canonical.hostname = 'buyrobruncheats.net';
+  canonical.search = '';
+  canonical.hash = '';
   if (canonical.pathname !== '/' && !canonical.pathname.endsWith('/')) {
     canonical.pathname = `${canonical.pathname}/`;
   }

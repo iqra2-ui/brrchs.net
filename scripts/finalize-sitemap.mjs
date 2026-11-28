@@ -118,11 +118,14 @@ const pageEntries = entries.filter((e) => {
   return !matchesSection(pathname, 'blog') && !matchesSection(pathname, 'forum');
 });
 
-const indexLastmod = entries
+const contentLastmod = entries
   .map((e) => e.lastmod)
   .filter(Boolean)
   .sort()
   .at(-1);
+/** Always stamp build-day lastmod so Search Console sees a fresh HTTPS index after each deploy. */
+const buildDay = new Date().toISOString().slice(0, 10);
+const indexLastmod = [contentLastmod, buildDay].filter(Boolean).sort().at(-1);
 const indexLastmodXml = indexLastmod ? `\n    <lastmod>${indexLastmod}</lastmod>` : '';
 
 writeUrlset(path.join(dist, 'sitemap-pages.xml'), pageEntries);
@@ -130,6 +133,17 @@ writeUrlset(path.join(dist, 'sitemap-blog.xml'), blogEntries);
 // Forum is noindex — do not publish a forum sitemap child.
 const forumSitemapPath = path.join(dist, 'sitemap-forum.xml');
 if (fs.existsSync(forumSitemapPath)) fs.unlinkSync(forumSitemapPath);
+
+for (const entry of [...pageEntries, ...blogEntries, ...entries]) {
+  if (!entry.loc.startsWith(`${siteOrigin}/`)) {
+    console.error(`finalize-sitemap: non-canonical loc ${entry.loc}`);
+    process.exit(1);
+  }
+  if (entry.loc.startsWith('http://')) {
+    console.error(`finalize-sitemap: http loc forbidden ${entry.loc}`);
+    process.exit(1);
+  }
+}
 
 const indexXml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="${URLSET_NS}">
