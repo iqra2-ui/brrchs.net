@@ -31,7 +31,7 @@ export const reviews: Review[] = [
     rating: 5,
     product: 'ROB RUN Elite',
     productHref: '/products/robrun-cheat/elite/',
-    title: 'obs didn't pick up the boxes',
+    title: "obs didn't pick up the boxes",
     body: "i was paranoid about stream-proof. recorded a dumb private vod first and it was clean. aim is basically off unless i'm getting melted. paid mostly so chat doesn't see esp nonsense.",
     date: 'Sep 4, 2026',
     verified: true,
