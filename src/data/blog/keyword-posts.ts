@@ -1,6 +1,6 @@
 import type { BlogPostFull } from './types';
 
-/** High-intent competitor-keyword guides — branded for buyrobruncheats.org only. */
+/** High-intent competitor-keyword guides — branded for buyrobruncheats.net only. */
 export const keywordBlogPosts: BlogPostFull[] = [
   {
     tag: 'Guides',
@@ -266,7 +266,7 @@ export const keywordBlogPosts: BlogPostFull[] = [
       },
       {
         type: 'p',
-        text: 'Hold the aim key and a ROB RUN aimbot reads player positions from memory and pulls your aim to a chosen bone. At [buyrobruncheats.org](/) we ship memory aim and silent aim with bone select, FOV, smoothing, visibility checks and a show-target marker—so you can dial a quiet Free Roam profile instead of a 120-degree snap onto a distant shooter in Flight.',
+        text: 'Hold the aim key and a ROB RUN aimbot reads player positions from memory and pulls your aim to a chosen bone. At [buyrobruncheats.net](/) we ship memory aim and silent aim with bone select, FOV, smoothing, visibility checks and a show-target marker—so you can dial a quiet Free Roam profile instead of a 120-degree snap onto a distant shooter in Flight.',
       },
       {
         type: 'p',
@@ -299,7 +299,7 @@ export const keywordBlogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: 'Shop Rob Run aimbot tiers',
-        text: 'Compare Lite awareness vs Pro/Elite soft aim on buyrobruncheats.org, then unlock access after checkout.',
+        text: 'Compare Lite awareness vs Pro/Elite soft aim on buyrobruncheats.net, then unlock access after checkout.',
         href: '/go/robrun/',
       },
       {
@@ -380,7 +380,7 @@ export const keywordBlogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: 'Get loot aim with Rob Run Cheat',
-        text: 'Elite builds on buyrobruncheats.org include loot aim and farm helpers—check live status, then checkout.',
+        text: 'Elite builds on buyrobruncheats.net include loot aim and farm helpers—check live status, then checkout.',
         href: '/go/robrun/',
       },
       {
@@ -443,7 +443,7 @@ export const keywordBlogPosts: BlogPostFull[] = [
       },
       {
         type: 'p',
-        text: 'Most players treat ESP and a ROB RUN wallhack as the same thing, because ROB RUN ESP draws its information over enemy players straight through walls. On buyrobruncheats.org, Lite starts with awareness modules—boxes, skeletons, names, distance, health and map overlay—before you ever turn on aim.',
+        text: 'Most players treat ESP and a ROB RUN wallhack as the same thing, because ROB RUN ESP draws its information over enemy players straight through walls. On buyrobruncheats.net, Lite starts with awareness modules—boxes, skeletons, names, distance, health and map overlay—before you ever turn on aim.',
       },
       { type: 'h2', text: 'What each readout is for' },
       {
@@ -486,7 +486,7 @@ export const keywordBlogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: 'Buy ROB RUN ESP on Lite+',
-        text: 'Start with Lite on buyrobruncheats.org for ESP and map overlay, or upgrade to Pro/Elite when you want soft aim too.',
+        text: 'Start with Lite on buyrobruncheats.net for ESP and map overlay, or upgrade to Pro/Elite when you want soft aim too.',
         href: '/products/robrun-cheat/',
       },
       { type: 'h2', text: "Field notes unique to robrun esp wallhack" },
@@ -549,7 +549,7 @@ export const keywordBlogPosts: BlogPostFull[] = [
       { type: 'h2', text: 'Movement and timing helpers' },
       {
         type: 'p',
-        text: 'Current menus may carry toggles for movement assists, reload timing helpers and loot auto-pickup, plus alerts when a heist objective is contested. Each saves a few inputs, and each shows up as unnaturally consistent timing over a full session. If you use them on buyrobruncheats.org builds, keep them off for creator accounts and Open World sessions where reports stack faster.',
+        text: 'Current menus may carry toggles for movement assists, reload timing helpers and loot auto-pickup, plus alerts when a heist objective is contested. Each saves a few inputs, and each shows up as unnaturally consistent timing over a full session. If you use them on buyrobruncheats.net builds, keep them off for creator accounts and Open World sessions where reports stack faster.',
       },
       {
         type: 'cta',
@@ -617,7 +617,7 @@ export const keywordBlogPosts: BlogPostFull[] = [
       { type: 'h2', text: 'Open World, ranked PvP and progression' },
       {
         type: 'p',
-        text: 'Open World and ranked PvP sit beside casual Free Roam. Learn a few districts before high-risk jobs. In live queues, loot swings and heist finales are where [loot aim](/blog/robrun-loot-aim/) and [ESP](/blog/robrun-esp-wallhack/) matter most on buyrobruncheats.org builds.',
+        text: 'Open World and ranked PvP sit beside casual Free Roam. Learn a few districts before high-risk jobs. In live queues, loot swings and heist finales are where [loot aim](/blog/robrun-loot-aim/) and [ESP](/blog/robrun-esp-wallhack/) matter most on buyrobruncheats.net builds.',
       },
       {
         type: 'cta',
@@ -665,7 +665,7 @@ export const keywordBlogPosts: BlogPostFull[] = [
     seoTitle: 'ROB RUN Anti-Cheat Guide | EAC Curse & Status',
     image: '/images/blog/vehicle-chase.webp',
     imageAlt: 'ROB RUN vehicle chase with ESP on police cars and drivers along a city road',
-    desc: 'Kefir’s EAC ban flow, player reports after Early Access, and what status labels mean on buyrobruncheats.org—status labels, patch updates and HWID keys.',
+    desc: 'Kefir’s EAC ban flow, player reports after Early Access, and what status labels mean on buyrobruncheats.net—status labels, patch updates and HWID keys.',
     date: 'Nov 10, 2026',
     readTime: '8 min read',
     author: 'Rob Run Cheats Editorial',
@@ -682,7 +682,7 @@ export const keywordBlogPosts: BlogPostFull[] = [
         type: 'p',
         text: 'That EAC ban flow, plus a few one-line patch notes, is about all Kefir has said in public. The Early Access notes listed “Improved anti-cheat” with no explanation. Whether kernel EAC is the only layer is still unconfirmed, and nothing public points to a kernel-level driver. Player reports run alongside detection, and since Early Access you get a notification when action is taken on a player you reported.',
       },
-      { type: 'h2', text: 'What live status means on buyrobruncheats.org' },
+      { type: 'h2', text: 'What live status means on buyrobruncheats.net' },
       {
         type: 'p',
         text: 'On our store page, Online means no detections are known for the current build today and it is kept updated after ROB RUN patches. That status can change after any update. We never claim unbannable tools.',
@@ -710,7 +710,7 @@ export const keywordBlogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: 'Check status, then get access',
-        text: 'Read the live banner on buyrobruncheats.org before every buy or launch—then open checkout when the build is online.',
+        text: 'Read the live banner on buyrobruncheats.net before every buy or launch—then open checkout when the build is online.',
         href: '/go/robrun/',
       },
       {

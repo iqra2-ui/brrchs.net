@@ -2,7 +2,7 @@ import type { BlogPostFull } from './types';
 
 /**
  * Short-slug guides distilled from current ROB RUN feature listings.
- * Branded for buyrobruncheats.org only — no third-party seller names.
+ * Branded for buyrobruncheats.net only — no third-party seller names.
  */
 export const featureGuidePosts: BlogPostFull[] = [
   {
@@ -205,7 +205,7 @@ export const featureGuidePosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: 'Get weapon helpers',
-        text: 'Weapon profiles ship with combat tiers—secure checkout on buyrobruncheats.org.',
+        text: 'Weapon profiles ship with combat tiers—secure checkout on buyrobruncheats.net.',
         href: '/go/robrun/',
       },
       {
@@ -270,7 +270,7 @@ export const featureGuidePosts: BlogPostFull[] = [
     body: [
       {
         type: 'p',
-        text: 'ROB RUN money glitch, infinite money and cash glitch are high-volume searches. They usually point at bug videos, cheat tables or economy rumors—not a maintained product feature on buyrobruncheats.org.',
+        text: 'ROB RUN money glitch, infinite money and cash glitch are high-volume searches. They usually point at bug videos, cheat tables or economy rumors—not a maintained product feature on buyrobruncheats.net.',
       },
       {
         type: 'p',
@@ -308,7 +308,7 @@ export const featureGuidePosts: BlogPostFull[] = [
       {
         type: 'ul',
         items: [
-          'Note the ROB RUN build and check the live status banner on buyrobruncheats.org',
+          'Note the ROB RUN build and check the live status banner on buyrobruncheats.net',
           'Reproduce the claim in Free Roam first—never on a fresh paid account',
           'If cash only appears locally until reconnect, it is not a stable economy exploit',
           'Prefer [loot ESP](/blog/loot/) routes over random memory editors',
@@ -345,7 +345,7 @@ export const featureGuidePosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: 'Shop real ROB RUN tools',
-        text: 'Compare ESP and combat tiers on buyrobruncheats.org—no fake money editors.',
+        text: 'Compare ESP and combat tiers on buyrobruncheats.net—no fake money editors.',
         href: '/go/robrun/',
       },
       {
@@ -430,7 +430,7 @@ export const featureGuidePosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: 'See supported features',
-        text: 'Read the features map on buyrobruncheats.org, then checkout for overlay and aim suites.',
+        text: 'Read the features map on buyrobruncheats.net, then checkout for overlay and aim suites.',
         href: '/go/robrun/',
       },
       {
@@ -446,14 +446,14 @@ export const featureGuidePosts: BlogPostFull[] = [
     seoTitle: 'ROB RUN Free Cheats | Download Risks',
     image: '/images/blog/plaza-firefight.webp',
     imageAlt: 'ROB RUN plaza firefight with multiple ESP boxes and distance readouts on rivals',
-    desc: 'ROB RUN free cheats and hack download searches—malware risk, fake “safe” files, and how portal licenses on buyrobruncheats.org work.',
+    desc: 'ROB RUN free cheats and hack download searches—malware risk, fake “safe” files, and how portal licenses on buyrobruncheats.net work.',
     date: 'Nov 11, 2026',
     readTime: '10 min read',
     author: 'Rob Run Cheats Editorial',
     body: [
       {
         type: 'p',
-        text: 'Players search ROB RUN cheats free, free cheats and hack download because the game is free to play. Paid access and free game are different things. Rob Run Cheats sells licenses delivered through a portal on buyrobruncheats.org—not anonymous EXE packs.',
+        text: 'Players search ROB RUN cheats free, free cheats and hack download because the game is free to play. Paid access and free game are different things. Rob Run Cheats sells licenses delivered through a portal on buyrobruncheats.net—not anonymous EXE packs.',
       },
       {
         type: 'p',
@@ -469,7 +469,7 @@ export const featureGuidePosts: BlogPostFull[] = [
           'Mirrors hosted on random file lockers with changing domains',
         ],
       },
-      { type: 'h2', text: 'Safer path on buyrobruncheats.org' },
+      { type: 'h2', text: 'Safer path on buyrobruncheats.net' },
       {
         type: 'ul',
         items: [
@@ -513,7 +513,7 @@ export const featureGuidePosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: 'Get portal access',
-        text: 'Licensed loader delivery after checkout on buyrobruncheats.org—no random free EXE.',
+        text: 'Licensed loader delivery after checkout on buyrobruncheats.net—no random free EXE.',
         href: '/go/robrun/',
       },
       {

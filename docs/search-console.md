@@ -1,11 +1,11 @@
-# Search Console workflow (buyrobruncheats.org)
+# Search Console workflow (buyrobruncheats.net)
 
 Use this checklist after each content or SEO deploy.
 
 ## Property & sitemap
 
-1. Open [Google Search Console](https://search.google.com/search-console) and add the **domain** property for `buyrobruncheats.org` if it is not already there.
-2. Under **Sitemaps**, submit: `https://buyrobruncheats.org/sitemap-index.xml`
+1. Open [Google Search Console](https://search.google.com/search-console) and add the **domain** property for `buyrobruncheats.net` if it is not already there.
+2. Under **Sitemaps**, submit: `https://buyrobruncheats.net/sitemap-index.xml`
 3. Confirm the sitemap reports success (no “couldn’t fetch” errors).
 
 ## After deploy

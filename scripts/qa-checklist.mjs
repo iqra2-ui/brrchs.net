@@ -62,30 +62,30 @@ if (!fs.existsSync(robotsPath)) {
 } else {
   const robots = read(robotsPath);
   if (!/sitemap:/i.test(robots)) fail('sitemap.xml and robots.txt', 'robots.txt has no Sitemap: line');
-  else if (!/Sitemap:\s*https:\/\/buyrobruncheats\.org\/sitemap-index\.xml/i.test(robots)) {
-    fail('sitemap.xml and robots.txt', 'robots Sitemap must point to https://buyrobruncheats.org/sitemap-index.xml');
-  } else ok('robots.txt live with Sitemap pointing at buyrobruncheats.org');
+  else if (!/Sitemap:\s*https:\/\/buyrobruncheats\.net\/sitemap-index\.xml/i.test(robots)) {
+    fail('sitemap.xml and robots.txt', 'robots Sitemap must point to https://buyrobruncheats.net/sitemap-index.xml');
+  } else ok('robots.txt live with Sitemap pointing at buyrobruncheats.net');
 }
 const sitemapIndexPath = path.join(dist, 'sitemap-index.xml');
 const sitemapPagesPath = path.join(dist, 'sitemap-pages.xml');
 const sitemapBlogPath = path.join(dist, 'sitemap-blog.xml');
 const sitemap0Path = path.join(dist, 'sitemap-0.xml');
 const requiredSitemapUrls = [
-  'https://buyrobruncheats.org/',
-  'https://buyrobruncheats.org/products/robrun-cheat/',
-  'https://buyrobruncheats.org/products/robrun-cheat/elite/',
-  'https://buyrobruncheats.org/blog/',
-  'https://buyrobruncheats.org/faq/',
-  'https://buyrobruncheats.org/support/',
-  'https://buyrobruncheats.org/reviews/',
+  'https://buyrobruncheats.net/',
+  'https://buyrobruncheats.net/products/robrun-cheat/',
+  'https://buyrobruncheats.net/products/robrun-cheat/elite/',
+  'https://buyrobruncheats.net/blog/',
+  'https://buyrobruncheats.net/faq/',
+  'https://buyrobruncheats.net/support/',
+  'https://buyrobruncheats.net/reviews/',
 ];
 if (!fs.existsSync(sitemapIndexPath)) {
   fail('sitemap.xml and robots.txt', 'sitemap-index.xml missing in dist');
 } else {
   const indexSm = read(sitemapIndexPath);
   const missingChildren = [];
-  if (!indexSm.includes('https://buyrobruncheats.org/sitemap-pages.xml')) missingChildren.push('sitemap-pages.xml loc');
-  if (!indexSm.includes('https://buyrobruncheats.org/sitemap-blog.xml')) missingChildren.push('sitemap-blog.xml loc');
+  if (!indexSm.includes('https://buyrobruncheats.net/sitemap-pages.xml')) missingChildren.push('sitemap-pages.xml loc');
+  if (!indexSm.includes('https://buyrobruncheats.net/sitemap-blog.xml')) missingChildren.push('sitemap-blog.xml loc');
   if (!fs.existsSync(sitemapPagesPath)) missingChildren.push('sitemap-pages.xml file');
   if (!fs.existsSync(sitemapBlogPath)) missingChildren.push('sitemap-blog.xml file');
   if (!fs.existsSync(sitemap0Path)) missingChildren.push('sitemap-0.xml file');

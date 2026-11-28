@@ -39,6 +39,14 @@ const buyLink = externalLinkProps(buyUrl);
     className,
   ]}
 >
+  <a
+    href={href}
+    class="catalog-card__corner"
+    aria-label={`View ${title} details`}
+    title="More details"
+  >
+    <Icon name="arrowUpRight" size={16} class="shrink-0" />
+  </a>
   <div class="catalog-card__top">
     {
       eyebrow && (

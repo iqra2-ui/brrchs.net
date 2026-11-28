@@ -1,7 +1,7 @@
 /**
  * Unique titles/descriptions per route — high-intent Rob Run cheats SERPs.
  * Titles ~50–60 chars; descriptions ~140–155 chars.
- * Primary keyword: Rob Run cheats / buyrobruncheats.org
+ * Primary keyword: Rob Run cheats / buyrobruncheats.net
  */
 
 export interface PageSeoEntry {
@@ -56,14 +56,14 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
       'Read Rob Run cheats buy guides—ESP, soft aim, banks & roulette, FOV, HWID recovery after bans, and loader setup notes for Windows Steam PC players.',
   },
   '/forum/': {
-    title: 'Rob Run Cheats Forum | ESP Soft Aim Spoofer Help Q&A',
+    title: 'Rob Run Cheats Forum | Checkout Loader & Patch Q&A',
     description:
-      'Rob Run cheats buyer forum: ESP and soft aim setup Q&A—overlay tuning, HWID tools, patch readiness and tier picks before you open secure checkout.',
+      'Buyer community for Rob Run cheats: checkout delivery, Windows loader setup, patch-day status, HWID swaps and support tickets—unique Q&A, not blog reprints.',
   },
   '/reviews/': {
     title: 'Rob Run Cheats Reviews | Verified Buyer Ratings 2026',
     description:
-      'Buyer reviews for ROB RUN Elite, HWID Spoofer, UGC, Skin Changer and Cloud DMA—ratings and setup notes after checkout on buyrobruncheats.org today.',
+      'Buyer reviews for ROB RUN Elite, HWID Spoofer, UGC, Skin Changer and Cloud DMA. Ratings and setup notes after checkout on buyrobruncheats.net.',
   },
   '/faq/': {
     title: 'Rob Run Cheats FAQ | Setup Ban Risk Before You Buy',
@@ -73,7 +73,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/terms/': {
     title: 'Rob Run Cheats Terms of Sale | License Refund Rules',
     description:
-      'Legal terms for purchasing Rob Run cheats licenses on buyrobruncheats.org—delivery, personal-use limits, refunds, ban risk and acceptable product use.',
+      'Legal terms for purchasing Rob Run cheats licenses on buyrobruncheats.net—delivery, personal-use limits, refunds, ban risk and acceptable product use.',
   },
   '/about/': {
     title: 'About Rob Run Cheats | Store Guides and Support Hub',
@@ -88,7 +88,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/privacy/': {
     title: 'Rob Run Cheats Privacy Policy | Cookies Data Rights',
     description:
-      'Privacy policy for buyrobruncheats.org—cookies, analytics, support ticket data, checkout partners, retention rules and your rights when browsing or buying.',
+      'Privacy policy for buyrobruncheats.net—cookies, analytics, support ticket data, checkout partners, retention rules and your rights when browsing or buying.',
   },
 };
 

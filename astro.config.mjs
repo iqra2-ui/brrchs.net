@@ -10,7 +10,7 @@ import { sitemapSerialize } from './src/config/sitemap.ts';
 // trailingSlash is ignored so middleware can 301 unsashed legacy URLs
 // instead of Astro hard-404ing them under trailingSlash:'always'.
 export default defineConfig({
-  site: 'https://buyrobruncheats.org',
+  site: 'https://buyrobruncheats.net',
   trailingSlash: 'ignore',
   compressHTML: true,
   prefetch: {

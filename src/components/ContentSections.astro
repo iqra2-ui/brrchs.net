@@ -26,11 +26,20 @@ const featuredPosts = getFeaturedBlogPosts(3);
       ))}
     </div>
 
-    <div class="mt-10 flex justify-start lg:justify-center">
+    <div class="mt-10 flex flex-wrap items-center justify-start gap-3 lg:justify-center">
       <Button as="a" href={ROUTES.blog} variant="outline">
         {t.blog.viewAll}
         <Icon name="arrowRight" size={17} />
       </Button>
+      <a href="/blog/buy-guide/" class="text-sm font-medium text-primary hover:underline">
+        Buy guide
+      </a>
+      <a href="/blog/are-robrun-cheats-safe/" class="text-sm font-medium text-muted-foreground hover:text-primary hover:underline">
+        Safety FAQ
+      </a>
+      <a href="/forum/" class="text-sm font-medium text-muted-foreground hover:text-primary hover:underline">
+        Buyer forum
+      </a>
     </div>
   </div>
 </section>

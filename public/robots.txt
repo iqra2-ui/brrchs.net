@@ -32,6 +32,6 @@ Disallow: /
 User-agent: CCBot
 Disallow: /
 
-Sitemap: https://buyrobruncheats.org/sitemap-index.xml
+Sitemap: https://buyrobruncheats.net/sitemap-index.xml
 
-# RSS: https://buyrobruncheats.org/rss.xml
+# RSS: https://buyrobruncheats.net/rss.xml

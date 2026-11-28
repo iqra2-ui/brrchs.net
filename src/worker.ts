@@ -1,13 +1,15 @@
 /**
- * Cloudflare Worker: 301 www/http (+ alternate hosts) → https://buyrobruncheats.org, then static assets.
+ * Cloudflare Worker: 301 www/http (+ alternate hosts) → https://buyrobruncheats.net, then static assets.
  * Requires assets.run_worker_first = true so this runs before index.html is served.
  */
 export interface Env {
   ASSETS: Fetcher;
 }
 
-const CANONICAL_HOST = 'buyrobruncheats.org';
+const CANONICAL_HOST = 'buyrobruncheats.net';
 const LEGACY_HOSTS = new Set([
+  'buyrobruncheats.org',
+  'www.buyrobruncheats.org',
   'robrun-cheats.com',
   'www.robrun-cheats.com',
   'robrun-hacks.net',

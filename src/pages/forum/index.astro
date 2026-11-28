@@ -4,18 +4,12 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/icons/Icon.astro';
 import { forumCategories, forumPosts } from '../../data/forum';
-import { blogPosts, getBlogPostTimestamp } from '../../data/blog';
 import { resolvePageSeo } from '../../config/seo';
 import { breadcrumbSchema, collectionPageSchema } from '../../utils/schema';
 
 const seo = resolvePageSeo('/forum/');
 const breadcrumbs = [{ name: 'Home', path: '/' }, { name: 'Forum', path: '/forum/' }];
 const categoryKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '');
-const sourceTimestamp = (path?: string) => {
-  const slug = path?.split('/').filter(Boolean).at(-1);
-  const article = blogPosts.find((item) => item.slug === slug);
-  return article ? getBlogPostTimestamp(article.date) : 0;
-};
 ---
 
 <BaseLayout
@@ -23,7 +17,7 @@ const sourceTimestamp = (path?: string) => {
   description={seo.description}
   noindex={true}
   jsonLd={[
-    collectionPageSchema({ name: 'ROB RUN buyer forum', description: seo.description, url: '/forum/' }),
+    collectionPageSchema({ name: 'Rob Run Cheats buyer forum', description: seo.description, url: '/forum/' }),
     breadcrumbSchema(breadcrumbs),
   ]}
 >
@@ -32,14 +26,14 @@ const sourceTimestamp = (path?: string) => {
       <Breadcrumbs items={breadcrumbs} />
       <header class="forum-hero">
         <div>
-          <p class="section-header__eyebrow">Buyer forum</p>
-          <h1>Rob Run Cheats Forum — ESP Soft Aim & Spoofer Help</h1>
+          <p class="section-header__eyebrow">Buyer community</p>
+          <h1>Rob Run Cheats Forum — Checkout, Loader & Patch Help</h1>
           <p class="forum-hero__copy">
-            ESP and map overlay questions come first here—overlay setup, distance filters, player tags and tier fit before checkout.
-            HWID and patch topics are covered too; Pro aimbot modules are explained in the dedicated aimbot buy guide.
+            Real buyer threads about delivery delays, Windows setup, patch-day status, HWID swaps and support tickets.
+            This board is separate from our long-form blog guides and stays noindex while we keep Q&amp;A useful.
           </p>
         </div>
-        <a class="forum-create" href="/blog/"><Icon name="messageCircle" size={17} /> Explore the guides</a>
+        <a class="forum-create" href="/support/"><Icon name="messageCircle" size={17} /> Open Support</a>
       </header>
 
       <div class="forum-layout">
@@ -63,11 +57,20 @@ const sourceTimestamp = (path?: string) => {
               <button type="button" data-forum-filter={categoryKey(category.name)} aria-pressed="false"><Icon name={category.icon} size={14} /> {category.name}</button>
             ))}
           </div>
-          <p class="forum-results-count" data-forum-visible-count>{forumPosts.length} guide discussions</p>
+          <p class="forum-results-count" data-forum-visible-count>{forumPosts.length} buyer discussions</p>
 
           <div class="forum-post-list" aria-live="polite">
             {forumPosts.map((post, index) => (
-              <article class="forum-post-card" data-forum-card data-post-slug={post.slug} data-upvotes={post.upvotes} data-category={categoryKey(post.category)} data-comments={post.commentsCount} data-published={sourceTimestamp(post.sourcePath)} data-order={index}>
+              <article
+                class="forum-post-card"
+                data-forum-card
+                data-post-slug={post.slug}
+                data-upvotes={post.upvotes}
+                data-category={categoryKey(post.category)}
+                data-comments={post.commentsCount}
+                data-published={Date.parse(post.publishedAt)}
+                data-order={index}
+              >
                 <div class="forum-vote" aria-label="Discussion voting">
                   <button class="forum-vote__up" type="button" data-vote-up aria-label="Upvote this discussion"><Icon name="chevronDown" size={16} /></button>
                   <strong data-vote-count>{post.upvotes}</strong>
@@ -77,15 +80,16 @@ const sourceTimestamp = (path?: string) => {
                   <div class="forum-post-meta">
                     <span class={`forum-community-avatar tone-${post.categoryTone}`}><Icon name="users" size={15} /></span>
                     <a href="#communities" class="forum-community-name">d/{post.category.toLowerCase().replaceAll(' ', '')}</a>
-                    <span>·</span><span><Icon name="userRound" size={13} /> Guide team</span><span>Guide-based Q&amp;A</span>
+                    <span>·</span>
+                    <span><Icon name="userRound" size={13} /> u/{post.author}</span>
+                    <span>{post.age}</span>
                   </div>
                   <a class="forum-post-title" href={`/forum/${post.slug}/`}>{post.title}</a>
                   <p class="forum-post-excerpt">{post.excerpt}</p>
-                  {post.sourceTitle && <p class="forum-source">From the guide: <a href={post.sourcePath}>{post.sourceTitle}</a></p>}
                   <div class="forum-post-actions">
                     {post.flair && <span class={`forum-flair tone-${post.categoryTone}`}>{post.flair}</span>}
                     <a href={`/forum/${post.slug}/`}><Icon name="messageCircle" size={15} /> {post.commentsCount} comments</a>
-                    <a href={`/forum/${post.slug}/`}><Icon name="arrowRight" size={15} /> Read discussion</a>
+                    <a href={`/forum/${post.slug}/`}><Icon name="arrowRight" size={15} /> Read thread</a>
                   </div>
                 </div>
               </article>
@@ -104,27 +108,30 @@ const sourceTimestamp = (path?: string) => {
           <section class="forum-side-card forum-about" id="community-guidelines">
             <div class="forum-side-card__banner"></div>
             <div class="forum-about__content">
-              <div class="forum-about__title"><span class="forum-community-avatar forum-community-avatar--brand"><img src="/logo.svg" alt="buyrobruncheats.org logo" width="34" height="34" /></span><h2>Buyer community</h2></div>
-              <p>A home for ROB RUN players on Windows to compare tiers, learn setup tips, and stay patch-ready.</p>
-              <div class="forum-stats"><span><b>{forumPosts.length}</b> guide discussions</span><span><b>{forumCategories.length}</b> topics</span></div>
-              <a class="forum-join" href="/blog/">Explore all guides</a>
+              <div class="forum-about__title"><span class="forum-community-avatar forum-community-avatar--brand"><img src="/logo.svg" alt="buyrobruncheats.net logo" width="34" height="34" /></span><h2>Buyer community</h2></div>
+              <p>Checkout, loader, patch-day and account threads from buyers — not republished blog articles.</p>
+              <div class="forum-stats"><span><b>{forumPosts.length}</b> discussions</span><span><b>{forumCategories.length}</b> topics</span></div>
+              <a class="forum-join" href="/support/">Contact Support</a>
             </div>
           </section>
           <section class="forum-side-card" id="communities">
             <h2 class="forum-side-heading">Communities</h2>
             <ul class="forum-community-list">
-              {forumCategories.map((category, index) => (
-                <li><a href={`/forum/?category=${categoryKey(category.name)}`}><span class={`forum-community-avatar tone-${category.tone}`} aria-hidden="true"><Icon name={category.icon} size={15} /></span><span><b>{category.name}</b><small>Browse related Q&amp;A</small></span><Icon name="chevronRight" size={15} /></a></li>
+              {forumCategories.map((category) => (
+                <li><a href={`/forum/?category=${categoryKey(category.name)}`}><span class={`forum-community-avatar tone-${category.tone}`} aria-hidden="true"><Icon name={category.icon} size={15} /></span><span><b>{category.name}</b><small>Buyer Q&amp;A</small></span><Icon name="chevronRight" size={15} /></a></li>
               ))}
             </ul>
-            <a class="forum-text-link" href="#communities">Browse all communities <Icon name="arrowRight" size={14} /></a>
           </section>
           <section class="forum-side-card forum-rules">
             <h2 class="forum-side-heading">Community guidelines</h2>
-            <ol><li>Keep it friendly and constructive</li><li>Stay on topic and add context</li><li>Mark spoilers and sensitive content</li></ol>
-            <a href="#community-guidelines">Read the full guidelines <Icon name="arrowRight" size={14} /></a>
+            <ol>
+              <li>No sharing loaders, keys or cracks</li>
+              <li>Use order IDs in Support — not public chat</li>
+              <li>Patch-day: trust the status banner first</li>
+            </ol>
+            <a href="/support/">Need official help? <Icon name="arrowRight" size={14} /></a>
           </section>
-          <p class="forum-sidebar-foot">About · Guidelines · Privacy · Terms<br />© {new Date().getFullYear()} buyrobruncheats.org</p>
+          <p class="forum-sidebar-foot">About · Privacy · Terms<br />© {new Date().getFullYear()} buyrobruncheats.net</p>
         </aside>
       </div>
     </div>
@@ -148,80 +155,92 @@ const sourceTimestamp = (path?: string) => {
     let activeFilter = new URLSearchParams(window.location.search).get('category') ?? 'all';
 
     function updateForum() {
-      const sort = sortButtons.find((button) => button.getAttribute('aria-pressed') === 'true')?.dataset.forumSort ?? 'popular';
-      const query = searchInput?.value.trim().toLocaleLowerCase() ?? '';
-      const ordered = [...cards].sort((a, b) => {
-        if (sort === 'latest') return Number(b.dataset.published) - Number(a.dataset.published);
-        if (sort === 'top') return Number(b.dataset.comments) - Number(a.dataset.comments);
-        return Number(a.dataset.order) - Number(b.dataset.order);
-      });
-      const matching = ordered.filter((card) => {
-        const matchesCategory = activeFilter === 'all' || card.dataset.category === activeFilter;
-        return matchesCategory && (!query || card.textContent?.toLocaleLowerCase().includes(query));
-      });
-      const pageCount = Math.max(1, Math.ceil(matching.length / pageSize));
-      currentPage = Math.min(currentPage, pageCount);
-      const firstVisible = (currentPage - 1) * pageSize;
-      const visibleCards = new Set(matching.slice(firstVisible, firstVisible + pageSize));
+      const query = (searchInput?.value ?? '').trim().toLowerCase();
+      const sort = sortButtons.find((button) => button.classList.contains('is-active'))?.dataset.forumSort ?? 'popular';
+      const matched = cards
+        .filter((card) => {
+          const category = card.dataset.category ?? '';
+          const text = card.textContent?.toLowerCase() ?? '';
+          const categoryOk = activeFilter === 'all' || category === activeFilter;
+          const queryOk = !query || text.includes(query);
+          return categoryOk && queryOk;
+        })
+        .sort((a, b) => {
+          if (sort === 'latest') return Number(b.dataset.published ?? 0) - Number(a.dataset.published ?? 0);
+          if (sort === 'top') return Number(b.dataset.comments ?? 0) - Number(a.dataset.comments ?? 0);
+          return Number(b.dataset.upvotes ?? 0) - Number(a.dataset.upvotes ?? 0);
+        });
 
-      ordered.forEach((card) => {
-        card.hidden = !visibleCards.has(card);
-        list?.append(card);
+      cards.forEach((card) => {
+        card.hidden = true;
+        list?.appendChild(card);
       });
 
-      if (countStatus) countStatus.textContent = `${matching.length} ${matching.length === 1 ? 'discussion' : 'discussions'}`;
-      if (visibleCount) visibleCount.textContent = `${matching.length} ${matching.length === 1 ? 'discussion' : 'discussions'}`;
-      if (emptyState) emptyState.hidden = matching.length > 0;
-      if (pagination) pagination.hidden = matching.length <= pageSize;
-      if (pageStatus) pageStatus.textContent = matching.length
-        ? `Showing ${firstVisible + 1}–${Math.min(firstVisible + pageSize, matching.length)} of ${matching.length}`
-        : '0 discussions';
+      const totalPages = Math.max(1, Math.ceil(matched.length / pageSize));
+      currentPage = Math.min(currentPage, totalPages);
+      const start = (currentPage - 1) * pageSize;
+      matched.slice(start, start + pageSize).forEach((card) => {
+        card.hidden = false;
+        list?.appendChild(card);
+      });
+
+      if (countStatus) countStatus.textContent = `${matched.length} discussions`;
+      if (visibleCount) visibleCount.textContent = `${matched.length} buyer discussions`;
+      if (emptyState) emptyState.hidden = matched.length > 0;
+      if (pagination) pagination.hidden = matched.length <= pageSize;
+      if (pageStatus) pageStatus.textContent = `Page ${currentPage} of ${totalPages}`;
       if (previousButton) previousButton.disabled = currentPage <= 1;
-      if (nextButton) nextButton.disabled = currentPage >= pageCount;
+      if (nextButton) nextButton.disabled = currentPage >= totalPages;
       if (pageButtons) {
-        pageButtons.replaceChildren(...Array.from({ length: pageCount }, (_, index) => {
+        pageButtons.innerHTML = '';
+        for (let page = 1; page <= totalPages; page += 1) {
           const button = document.createElement('button');
-          const page = index + 1;
           button.type = 'button';
           button.textContent = String(page);
-          button.setAttribute('aria-label', `Page ${page}`);
+          button.setAttribute('aria-label', `Go to page ${page}`);
           if (page === currentPage) button.setAttribute('aria-current', 'page');
           button.addEventListener('click', () => {
             currentPage = page;
             updateForum();
           });
-          return button;
-        }));
+          pageButtons.appendChild(button);
+        }
       }
     }
 
-    sortButtons.forEach((button) => button.addEventListener('click', () => {
-      sortButtons.forEach((item) => {
-        const active = item === button;
-        item.classList.toggle('is-active', active);
-        item.setAttribute('aria-pressed', String(active));
+    sortButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        sortButtons.forEach((item) => {
+          item.classList.toggle('is-active', item === button);
+          item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
+        });
+        currentPage = 1;
+        updateForum();
       });
-      currentPage = 1;
-      updateForum();
-    }));
+    });
 
-    filterButtons.forEach((button) => button.addEventListener('click', () => {
-      activeFilter = button.dataset.forumFilter ?? 'all';
-      filterButtons.forEach((item) => {
-        const active = item === button;
-        item.classList.toggle('is-active', active);
-        item.setAttribute('aria-pressed', String(active));
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        activeFilter = button.dataset.forumFilter ?? 'all';
+        filterButtons.forEach((item) => {
+          item.classList.toggle('is-active', item === button);
+          item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
+        });
+        const url = new URL(window.location.href);
+        if (activeFilter === 'all') url.searchParams.delete('category');
+        else url.searchParams.set('category', activeFilter);
+        window.history.replaceState({}, '', url);
+        currentPage = 1;
+        updateForum();
       });
-      currentPage = 1;
-      updateForum();
-    }));
+    });
 
     searchInput?.addEventListener('input', () => {
       currentPage = 1;
       updateForum();
     });
     previousButton?.addEventListener('click', () => {
-      currentPage = Math.max(1, currentPage - 1);
+      currentPage -= 1;
       updateForum();
     });
     nextButton?.addEventListener('click', () => {
@@ -229,15 +248,12 @@ const sourceTimestamp = (path?: string) => {
       updateForum();
     });
 
-    const initialFilter = filterButtons.find((button) => button.dataset.forumFilter === activeFilter);
-    if (initialFilter) {
+    const initial = filterButtons.find((button) => button.dataset.forumFilter === activeFilter);
+    if (initial) {
       filterButtons.forEach((item) => {
-        const active = item === initialFilter;
-        item.classList.toggle('is-active', active);
-        item.setAttribute('aria-pressed', String(active));
+        item.classList.toggle('is-active', item === initial);
+        item.setAttribute('aria-pressed', item === initial ? 'true' : 'false');
       });
-    } else {
-      activeFilter = 'all';
     }
     updateForum();
   </script>

@@ -7,7 +7,7 @@ const productBase = PRODUCT_BASE;
 export const en: Translations = {
   site: {
     name: 'Rob Run Cheats',
-    domain: 'buyrobruncheats.org',
+    domain: 'buyrobruncheats.net',
     title: 'Rob Run Cheats | ESP Soft Aim Roulette & Spoofer PC',
     description:
       'Buy Rob Run cheats for Steam PC: ESP, soft aim, banks & roulette markers, betting helpers and HWID spoofer—stream-proof overlays for Open World and Heists.',
@@ -150,7 +150,7 @@ export const en: Translations = {
     eyebrow: 'Why us',
     title: 'Why buy Rob Run Cheats here—patches, not empty promises',
     subtitle:
-      'Most Rob Run cheat shops ship stale loaders, obvious aim assist, and ticket bots. We built buyrobruncheats.org around patch-day delivery, humanized soft aim, and real Discord support.',
+      'Most Rob Run cheat shops ship stale loaders, obvious aim assist, and ticket bots. We built buyrobruncheats.net around patch-day delivery, humanized soft aim, and real Discord support.',
     usLabel: 'Rob Run Cheats',
     otherLabel: 'Typical provider',
     rows: [
@@ -193,7 +193,7 @@ export const en: Translations = {
       {
         value: '600+',
         title: 'Active users',
-        desc: 'ROB RUN PC players running ESP, aim assist and utilities from buyrobruncheats.org.',
+        desc: 'ROB RUN PC players running ESP, aim assist and utilities from buyrobruncheats.net.',
       },
     ],
   },
@@ -491,7 +491,7 @@ export const en: Translations = {
         title: 'ROB RUN Anti-Cheat: EAC Curse, Reports and What Status Labels Mean',
         slug: 'robrun-anti-cheat-undetected',
         image: '/images/blog/alley-fight.webp',
-        desc: 'Kefir’s EAC ban flow, player reports after Early Access, and what status labels mean on buyrobruncheats.org—status labels, patch updates and HWID keys.',
+        desc: 'Kefir’s EAC ban flow, player reports after Early Access, and what status labels mean on buyrobruncheats.net—status labels, patch updates and HWID keys.',
         date: 'Nov 10, 2026',
         readTime: '8 min read',
       },
@@ -536,7 +536,7 @@ export const en: Translations = {
         title: 'Are Rob Run Cheats Safe? EAC Curse, Reports & Status',
         slug: 'are-robrun-cheats-safe',
         image: '/images/blog/neryz-fight-a.webp',
-        desc: 'Are Rob Run cheats safe? EAC ban, player reports, and what status labels mean on buyrobruncheats.org—without unbannable claims.',
+        desc: 'Are Rob Run cheats safe? EAC ban, player reports, and what status labels mean on buyrobruncheats.net—without unbannable claims.',
         date: 'Nov 7, 2026',
         readTime: '7 min read',
       },
@@ -653,7 +653,7 @@ export const en: Translations = {
         title: 'Buy ROB RUN HWID Spoofer After an Game Ban — Reset Guide',
         slug: 'hwid',
         image: '/images/blog/aim-assist-close.webp',
-        desc: 'Hardware flagged after a Easy Anti-Cheat ban? Buy ROB RUN HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at buyrobruncheats.org.',
+        desc: 'Hardware flagged after a Easy Anti-Cheat ban? Buy ROB RUN HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at buyrobruncheats.net.',
         date: 'Aug 13, 2026',
         readTime: '7 min read',
       },
@@ -837,7 +837,7 @@ export const en: Translations = {
         num: '01',
         phase: 'Before purchase',
         title: 'Check Steam Early Access build status',
-        desc: 'Read the live banner on buyrobruncheats.org before you buy or launch.',
+        desc: 'Read the live banner on buyrobruncheats.net before you buy or launch.',
       },
       {
         num: '02',
@@ -942,7 +942,7 @@ export const en: Translations = {
       {
         num: '01',
         q: 'Where do I check if Rob Run cheats are online?',
-        a: 'The live status banner is on buyrobruncheats.org and in the Discord #status channel. Always check after a ROB RUN patch or a Easy Anti-Cheat update.',
+        a: 'The live status banner is on buyrobruncheats.net and in the Discord #status channel. Always check after a ROB RUN patch or a Easy Anti-Cheat update.',
       },
       {
         num: '02',
@@ -967,12 +967,12 @@ export const en: Translations = {
       {
         num: '06',
         q: 'Where are products and utilities listed?',
-        a: 'Rob Run Cheats, HWID Spoofer and UGC live at buyrobruncheats.org/products/robrun-cheat with feature lists and checkout via our partner.',
+        a: 'Rob Run Cheats, HWID Spoofer and UGC live at buyrobruncheats.net/products/robrun-cheat with feature lists and checkout via our partner.',
       },
     ],
   },
   footer: {
-    tagline: 'Buy Rob Run cheats — ESP, aim assist & utilities for PC. Secure checkout at buyrobruncheats.org',
+    tagline: 'Buy Rob Run cheats — ESP, aim assist & utilities for PC. Secure checkout at buyrobruncheats.net',
     explore: 'Shop',
     exploreLinks: [
       { href: '/', label: 'What you can buy', ariaLabel: 'Features', scrollTarget: 'features' },
@@ -992,12 +992,12 @@ export const en: Translations = {
     about: {
       title: 'About Rob Run Cheats — Store & Support Hub',
       description:
-        'Meet the team behind buyrobruncheats.org—buy Rob Run cheats with ESP, soft aim and Windows utilities, plus patch-day updates and Discord help after checkout.',
+        'Meet the team behind buyrobruncheats.net—buy Rob Run cheats with ESP, soft aim and Windows utilities, plus patch-day updates and Discord help after checkout.',
       sections: [
         {
           heading: 'Who we are',
           paragraphs: [
-            'Rob Run Cheats (buyrobruncheats.org) is a buyer-focused storefront for Rob Run cheats on Steam PC. We publish tier comparisons, setup guides, and honest risk notes so you know what you are purchasing before checkout—not vague marketing copy.',
+            'Rob Run Cheats (buyrobruncheats.net) is a buyer-focused storefront for Rob Run cheats on Steam PC. We publish tier comparisons, setup guides, and honest risk notes so you know what you are purchasing before checkout—not vague marketing copy.',
             'Editorial guides are written and updated by the Rob Run Cheats Editorial team after each major ROB RUN or Easy Anti-Cheat patch cycle. Every blog post shows a “Last verified” date so you can see when the recommendations were last checked against the live status banner.',
             'We are not Kefir and we are not affiliated with Kefir, Steam, or Easy Anti-Cheat. ROB RUN is a trademark of Kefir. Product names on this site describe software categories (ESP, aim assist, utilities), not official game features.',
           ],
@@ -1021,7 +1021,7 @@ export const en: Translations = {
         {
           heading: 'Editorial standards & corrections',
           paragraphs: [
-            'Rob Run Cheats Editorial maintains buy guides, feature explainers and myth pages (money glitch, dupe, free downloads). We prefer primary URLs on buyrobruncheats.org—product pages for shopping and blog posts for how-to—and we consolidate thin or duplicate paths with 301 redirects.',
+            'Rob Run Cheats Editorial maintains buy guides, feature explainers and myth pages (money glitch, dupe, free downloads). We prefer primary URLs on buyrobruncheats.net—product pages for shopping and blog posts for how-to—and we consolidate thin or duplicate paths with 301 redirects.',
             'If a guide is wrong after a patch, open a Discord ticket with the article URL, ROB RUN build and a screenshot. We correct factual errors, outdated module lists and broken internal links; we do not rewrite history to hide risk language.',
             'Material corrections are noted on the article (“Last verified” date) and, when needed, summarized in Discord #status. We do not publish FAQPage or HowTo rich-result schema on commercial pages—structured data stays JSON-LD for Organization, WebSite, Product, BlogPosting and breadcrumbs with on-domain canonical URLs.',
           ],
@@ -1069,12 +1069,12 @@ export const en: Translations = {
     privacy: {
       title: 'Privacy Policy — Data, Cookies & Checkout',
       description:
-        'Privacy policy for buyrobruncheats.org: how we handle cookies, analytics, Discord tickets, checkout partners, data retention and your rights as a shopper.',
+        'Privacy policy for buyrobruncheats.net: how we handle cookies, analytics, Discord tickets, checkout partners, data retention and your rights as a shopper.',
       sections: [
         {
           heading: 'Scope',
           paragraphs: [
-            'This privacy policy covers buyrobruncheats.org—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your operator portal; those services have their own policies when you leave our domain.',
+            'This privacy policy covers buyrobruncheats.net—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your operator portal; those services have their own policies when you leave our domain.',
             'Last updated: October 2026. We may revise this page when our analytics or support tools change; material updates will be reflected in the date above.',
           ],
         },
@@ -1083,7 +1083,7 @@ export const en: Translations = {
           paragraphs: [
             'When Google Analytics is enabled, we may receive aggregated metrics such as pages viewed, referral source, device category, browser, and approximate geography. We use this to see which buy guides and product pages help shoppers—not to build individual advertising profiles on this site.',
             'If you open a Discord support ticket, we see what you send there: Discord username, message text, attachments you choose to upload, and any order ID or email you provide for billing lookup.',
-            'We do not ask for your ROB RUN account password on buyrobruncheats.org. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
+            'We do not ask for your ROB RUN account password on buyrobruncheats.net. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
           ],
         },
         {
@@ -1104,7 +1104,7 @@ export const en: Translations = {
           paragraphs: [
             'Analytics cookies (when enabled) measure traffic volume. You can block or delete cookies in your browser; the site remains readable without them.',
             'We store theme preference (light or dark) in local storage so your choice persists between visits. That value stays on your device unless you clear site data.',
-            'We do not use advertising cookies on buyrobruncheats.org for retargeting across unrelated websites.',
+            'We do not use advertising cookies on buyrobruncheats.net for retargeting across unrelated websites.',
           ],
         },
         {
@@ -1117,7 +1117,7 @@ export const en: Translations = {
         {
           heading: 'Security',
           paragraphs: [
-            'buyrobruncheats.org is served over HTTPS. Do not send payment details or portal passwords through Discord tickets; use the official checkout and portal only.',
+            'buyrobruncheats.net is served over HTTPS. Do not send payment details or portal passwords through Discord tickets; use the official checkout and portal only.',
           ],
         },
         {
@@ -1131,13 +1131,13 @@ export const en: Translations = {
           heading: 'Your choices and rights',
           paragraphs: [
             'You can opt out of analytics cookies via browser settings or extensions. For portal or billing data held by the checkout provider, contact that provider using the links in your order email.',
-            'For privacy questions about buyrobruncheats.org or Discord tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
+            'For privacy questions about buyrobruncheats.net or Discord tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
           ],
         },
         {
           heading: 'Children',
           paragraphs: [
-            'buyrobruncheats.org is not directed at children under 13, and we do not knowingly collect personal information from children. ROB RUN is rated for mature audiences; purchasers must comply with Steam, Steam and local age rules.',
+            'buyrobruncheats.net is not directed at children under 13, and we do not knowingly collect personal information from children. ROB RUN is rated for mature audiences; purchasers must comply with Steam, Steam and local age rules.',
           ],
         },
       ],
@@ -1145,12 +1145,12 @@ export const en: Translations = {
     terms: {
       title: 'Rob Run Cheats Terms of Sale',
       description:
-        'Rules for purchasing Rob Run cheats licenses on buyrobruncheats.org—delivery, personal use, refunds, Easy Anti-Cheat risk and acceptable product use.',
+        'Rules for purchasing Rob Run cheats licenses on buyrobruncheats.net—delivery, personal use, refunds, Easy Anti-Cheat risk and acceptable product use.',
       sections: [
         {
           heading: 'Agreement',
           paragraphs: [
-            'Last updated: September 2026. By using buyrobruncheats.org or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
+            'Last updated: September 2026. By using buyrobruncheats.net or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
           ],
         },
         {
@@ -1163,7 +1163,7 @@ export const en: Translations = {
         {
           heading: 'Checkout and delivery',
           paragraphs: [
-            'Payment and license delivery run on external checkout pages. buyrobruncheats.org does not process or store payment card numbers.',
+            'Payment and license delivery run on external checkout pages. buyrobruncheats.net does not process or store payment card numbers.',
             'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching ROB RUN.',
           ],
         },

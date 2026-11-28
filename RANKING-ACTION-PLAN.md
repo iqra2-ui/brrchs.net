@@ -1,4 +1,4 @@
-# Ranking action plan — buyrobruncheats.org
+# Ranking action plan — buyrobruncheats.net
 
 **Role lens:** 15+ year SEO engineer  
 **Evidence:** offline `dist/` crawl (68 pages, 0 issues) + competitor SERP sample (Avalanche, Elocarry, Mitamers, SSZ, Nexus)  
@@ -14,7 +14,7 @@ Your **on-page / schema / GEO foundation is ready**. Ranking is blocked first by
 
 ## P0 — Must do before any ranking talk
 
-1. **Connect domain** until `https://buyrobruncheats.org/` returns 200  
+1. **Connect domain** until `https://buyrobruncheats.net/` returns 200  
 2. **Google Search Console** verify + submit `sitemap-index.xml`  
 3. Set **IndexNow** key if you use Bing  
 

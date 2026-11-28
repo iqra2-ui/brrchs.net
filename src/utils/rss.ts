@@ -36,7 +36,7 @@ export function buildRssFeed(): string {
   <channel>
     <title>Rob Run Cheats Blog</title>
     <link>${SITE_ORIGIN}/blog/</link>
-    <description>Rob Run cheat guides, patch notes, and setup walkthroughs from buyrobruncheats.org.</description>
+    <description>Rob Run cheat guides, patch notes, and setup walkthroughs from buyrobruncheats.net.</description>
     <language>en-us</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
     <atom:link href="${feedUrl}" rel="self" type="application/rss+xml" />

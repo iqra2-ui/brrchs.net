@@ -18,7 +18,7 @@ const heroMarqueePills = [
 ];
 
 /** Cap hero slides for LCP while still showcasing the approved screenshot set. */
-const heroSlides = heroGameplayImages.slice(0, 8).map((img) => ({
+const heroSlides = heroGameplayImages.slice(0, 5).map((img) => ({
   src: img.src,
   alt: img.alt,
   caption: img.caption,
@@ -59,6 +59,19 @@ const heroSlides = heroGameplayImages.slice(0, 8).map((img) => ({
             class="slide-reveal-btn--lg"
             ariaLabel={h.ctaPrimary}
           />
+          <a
+            href="/products/robrun-cheat/"
+            class="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
+          >
+            Compare products
+            <Icon name="arrowRight" size={15} />
+          </a>
+          <a
+            href="/blog/buy-guide/"
+            class="inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground hover:text-primary hover:underline"
+          >
+            Buy guide
+          </a>
         </div>
       </div>
 

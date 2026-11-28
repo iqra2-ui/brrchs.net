@@ -27,7 +27,7 @@ export function websiteSchema() {
     url: `${SITE_ORIGIN}/`,
     inLanguage: 'en-US',
     description:
-      'Shop Rob Run Cheats for Windows—player ESP, opponent map, soft aim, aim assist and stream-proof overlays. Always check the live status banner after ROB RUN patches at buyrobruncheats.org.',
+      'Shop Rob Run Cheats for Windows—player ESP, opponent map, soft aim, aim assist and stream-proof overlays. Always check the live status banner after ROB RUN patches at buyrobruncheats.net.',
   };
 }
 
@@ -127,7 +127,7 @@ export function discussionForumPostingSchema(input: {
 
 /** Offer landing URL — prefer on-domain product paths for Product rich results. */
 function offerUrl(path: string): string {
-  if (path.startsWith('https://buyrobruncheats.org/') || path.startsWith('/')) {
+  if (path.startsWith('https://buyrobruncheats.net/') || path.startsWith('/')) {
     return path.startsWith('http') ? path : canonicalUrl(path);
   }
   // Never emit off-domain checkout hosts inside Product.offers.url

@@ -1,4 +1,4 @@
-export const SITE_DOMAIN = 'buyrobruncheats.org';
+export const SITE_DOMAIN = 'buyrobruncheats.net';
 export const SITE_URL = `https://${SITE_DOMAIN}`;
 export const PRODUCT_BASE = '/products/robrun-cheat/';
 export const TITLE_PREFIX = 'Buy Rob Run Cheats';

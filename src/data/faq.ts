@@ -69,7 +69,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'setup',
     icon: 'faqStatus',
     q: 'Where do I check if Rob Run cheats are online?',
-    a: a('The live status banner is on buyrobruncheats.org and in the Discord #status channel. Always check it after a ROB RUN update, a major patch, or a Easy Anti-Cheat update.'),
+    a: a('The live status banner is on buyrobruncheats.net and in the Discord #status channel. Always check it after a ROB RUN update, a major patch, or a Easy Anti-Cheat update.'),
   },
   {
     id: 'after-buy',
@@ -285,7 +285,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'safety',
     icon: 'faqEacUpdate',
     q: 'What should I do after a Easy Anti-Cheat or ROB RUN update?',
-    a: a('Check buyrobruncheats.org status and Discord #status. Do not launch until the banner shows online. Reload your loader, then use conservative presets and test in Free Roam first. The ROB RUN patch day checklist covers the full routine.'),
+    a: a('Check buyrobruncheats.net status and Discord #status. Do not launch until the banner shows online. Reload your loader, then use conservative presets and test in Free Roam first. The ROB RUN patch day checklist covers the full routine.'),
   },
   {
     id: 'eac-init',
@@ -423,7 +423,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       topic: 'blog',
       icon: 'faqBlogGuideStart',
       q: 'Should I use practice-mode commands in live Open World or Heists?',
-      a: a('No. Practice-mode and offline trainer tools only work when you host Practice or Free Roam offline. Live Open World, Open World and Heists need separate Rob Run cheats from buyrobruncheats.org tiers—and carries ban risk.'),
+      a: a('No. Practice-mode and offline trainer tools only work when you host Practice or Free Roam offline. Live Open World, Open World and Heists need separate Rob Run cheats from buyrobruncheats.net tiers—and carries ban risk.'),
     },
     {
       id: 'blog-guide-tier',

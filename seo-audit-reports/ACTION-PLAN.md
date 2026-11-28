@@ -1,11 +1,11 @@
-# SEO ACTION PLAN — buyrobruncheats.org
+# SEO ACTION PLAN — buyrobruncheats.net
 
-**Canonical host:** `https://buyrobruncheats.org`  
+**Canonical host:** `https://buyrobruncheats.net`  
 **Brand:** Rob Run Cheats
 
 ## Done
 
-- Domain remapped to `buyrobruncheats.org` (canonicals, robots, sitemaps, schema, email, Worker)
+- Domain remapped to `buyrobruncheats.net` (canonicals, robots, sitemaps, schema, email, Worker)
 - Homepage / product H1s use hacks branding
 - FAQPage JSON-LD removed from commercial blog posts
 - Catalog includes Elite, HWID Spoofer, UGC, Skin Changer, Cloud DMA + roulette guides
@@ -14,7 +14,7 @@
 
 | # | Action | Why |
 |---|--------|-----|
-| 1 | Point `buyrobruncheats.org` DNS + HTTPS | Live indexing / CWV |
+| 1 | Point `buyrobruncheats.net` DNS + HTTPS | Live indexing / CWV |
 | 2 | Run PageSpeed after DNS | Confirm LCP/INP/CLS |
 | 3 | Set `INDEXNOW_KEY`, publish key file, submit sitemap in GSC | Indexing velocity |
 

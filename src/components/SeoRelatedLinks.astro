@@ -16,18 +16,23 @@ interface Props {
 
 const defaultLinks: LinkItem[] = [
   { href: ROUTES.products, label: 'Open products hub for all tiers' },
+  { href: '/products/robrun-cheat/elite/', label: 'Buy ROB RUN Elite cheats' },
+  { href: '/products/robrun-cheat/hwid-spoofer/', label: 'ROB RUN HWID Spoofer page' },
+  { href: '/products/robrun-cheat/ugc/', label: 'UGC Steam recovery tools' },
+  { href: '/products/robrun-cheat/skin-changer/', label: 'Skin Changer cosmetics page' },
+  { href: '/products/robrun-cheat/cloud-dma/', label: 'Cloud DMA loader layer' },
+  { href: '/products/robrun-cheat/utilities/', label: 'Compare Spoofer UGC Skin Cloud' },
   { href: '/blog/buy-guide/', label: 'How to buy Rob Run cheats' },
   { href: '/blog/lite-vs-pro/', label: 'Compare Lite vs Pro tiers' },
   { href: '/blog/patch-day/', label: 'ROB RUN patch-day checklist' },
-  { href: '/products/robrun-cheat/elite/', label: 'Purchase Elite ESP soft aim & roulette' },
-  { href: '/blog/roulette/', label: 'Read banks & roulette feature guide' },
-  { href: '/products/robrun-cheat/utilities/', label: 'Spoofer Skin Changer Cloud DMA table' },
-  { href: ROUTES.blog, label: 'Read checkout and tier guides' },
-  { href: ROUTES.faq, label: 'Open buying FAQ answers' },
-  { href: ROUTES.reviews, label: 'See product review scores' },
-  { href: '/about/', label: 'About the Rob Run Cheats store' },
-  { href: '/support/', label: 'Open support and delivery help' },
-  { href: '/privacy/', label: 'Read the privacy policy' },
+  { href: '/blog/roulette/', label: 'Banks & roulette feature guide' },
+  { href: '/blog/are-robrun-cheats-safe/', label: 'Are Rob Run cheats safe?' },
+  { href: ROUTES.blog, label: 'Full blog guides archive' },
+  { href: ROUTES.faq, label: 'Buying FAQ before checkout' },
+  { href: ROUTES.reviews, label: 'Verified buyer reviews' },
+  { href: '/forum/', label: 'Buyer forum Q&A threads' },
+  { href: '/about/', label: 'About Rob Run Cheats store' },
+  { href: '/support/', label: 'Support delivery & tickets' },
 ];
 
 const { title = 'Shop Rob Run cheats & guides', links = defaultLinks } = Astro.props;

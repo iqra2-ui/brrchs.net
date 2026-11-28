@@ -110,7 +110,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Compare aim & ESP tiers",
-        text: "Pick Lite for awareness or Pro/Elite for soft aim and timing helpers — secure checkout at buyrobruncheats.org.",
+        text: "Pick Lite for awareness or Pro/Elite for soft aim and timing helpers — secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "Next: [full features map](/blog/features/) → [Lite vs Pro](/blog/lite-vs-pro/) → [products hub](/products/robrun-cheat/)." },
@@ -175,7 +175,7 @@ export const blogPosts: BlogPostFull[] = [
         ],
       },
       { type: 'h2', text: "What you should do every session" },
-      { type: 'p', text: "Check the live status banner on buyrobruncheats.org before launch. After an EAC ban or anti-cheat update, run the [patch-day checklist](/blog/patch-day/). Startup errors are usually not bans — see the [Easy Anti-Cheat errors guide](/blog/eac-error/). Architecture detail: [external loader guide](/blog/external/)." },
+      { type: 'p', text: "Check the live status banner on buyrobruncheats.net before launch. After an EAC ban or anti-cheat update, run the [patch-day checklist](/blog/patch-day/). Startup errors are usually not bans — see the [Easy Anti-Cheat errors guide](/blog/eac-error/). Architecture detail: [external loader guide](/blog/external/)." },
       { type: 'h2', text: "Stealth play still matters" },
       { type: 'p', text: "A clean loader does not hide perfect play. Keep soft aim smoothing high, ESP ranges modest and ranked PvP presets separate from casual Free Roam. Streamers should enable [Stream Proof](/blog/stream-proof/) and test a local recording before going live." },
       {
@@ -293,7 +293,7 @@ export const blogPosts: BlogPostFull[] = [
     seoTitle: "Are Rob Run Cheats Safe? | Ban Risk Guide Before Buy",
     image: "/images/blog/long-range-esp.webp",
     imageAlt: 'ROB RUN long-range ESP tracking distant players across an open street',
-    desc: "Are Rob Run cheats safe? EAC ban, player reports, and what status labels mean on buyrobruncheats.org—without unbannable claims.",
+    desc: "Are Rob Run cheats safe? EAC ban, player reports, and what status labels mean on buyrobruncheats.net—without unbannable claims.",
     date: "Nov 7, 2026",
     readTime: "7 min read",
     author: "Rob Run Cheats Editorial",
@@ -334,7 +334,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Start small, judge the build",
-        text: "Compare tiers on buyrobruncheats.org, check live status, then unlock access when you are ready.",
+        text: "Compare tiers on buyrobruncheats.net, check live status, then unlock access when you are ready.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "Next: [anti-cheat EAC guide](/blog/robrun-anti-cheat-undetected/) · [products hub](/products/robrun-cheat/)." },
@@ -382,7 +382,7 @@ export const blogPosts: BlogPostFull[] = [
     readTime: "10 min read",
     body: [
       { type: 'p', text: "Searching for \"Rob Run cheat codes\" usually ends in one of two places: a list of F1 admin commands, or a storefront that sells software for live Open World and Heists. They are not the same product. Admin commands only run in a match where you hold owner or moderator rights. If you want ESP, aimbot and map overlay on Open World, Heists and street fights, you need a private loader from the [live-match products catalog](/products/robrun-cheat/)—not a console code list." },
-      { type: 'p', text: "Commands such as practice mode, trainer invincibility and Practice lab spawns are custom-battle tools. In live Open World, Free Roam and Heists matchmaking, the console ignores them. That is why players who want a real advantage in live rivals skip console lists and head straight to a paid loader. buyrobruncheats.org sells that loader in three tiers: Lite, Pro and Elite." },
+      { type: 'p', text: "Commands such as practice mode, trainer invincibility and Practice lab spawns are custom-battle tools. In live Open World, Free Roam and Heists matchmaking, the console ignores them. That is why players who want a real advantage in live rivals skip console lists and head straight to a paid loader. buyrobruncheats.net sells that loader in three tiers: Lite, Pro and Elite." },
       { type: 'h2', text: "What you actually get when you buy" },
       {
         type: 'table',
@@ -493,7 +493,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Upgrade to live-match tools",
-        text: "ESP, map overlay and aim assist ship through secure checkout at buyrobruncheats.org.",
+        text: "ESP, map overlay and aim assist ship through secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "Any third-party software carries ban risk. Keep presets conservative and read the status banner before you play." },
@@ -540,7 +540,7 @@ export const blogPosts: BlogPostFull[] = [
     date: "Aug 18, 2026",
     readTime: "7 min read",
     body: [
-      { type: 'p', text: "You bought your tier at [buyrobruncheats.org](/products/robrun-cheat/). Now you want it running. This post is the post-checkout setup path: portal, loader, preset, first test. Admin console commands are not part of it—admin commands do not equal live-match cheats, and our loader is what runs on Open World, Heists and street fights." },
+      { type: 'p', text: "You bought your tier at [buyrobruncheats.net](/products/robrun-cheat/). Now you want it running. This post is the post-checkout setup path: portal, loader, preset, first test. Admin console commands are not part of it—admin commands do not equal live-match cheats, and our loader is what runs on Open World, Heists and street fights." },
       { type: 'h2', text: "Step 1: Confirm your order and log into the portal" },
       { type: 'p', text: "Use the email from checkout. Your operator portal unlocks the loader, the setup guide and the config library for your tier. Download only from the portal; never from links in comments or DMs." },
       { type: 'h2', text: "Step 2: Check requirements" },
@@ -663,7 +663,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Pick your tier today",
-        text: "Compare Lite, Pro and Elite, then get access through secure checkout at buyrobruncheats.org.",
+        text: "Compare Lite, Pro and Elite, then get access through secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "Third-party software carries ban risk. Check the live status banner and keep presets conservative." },
@@ -738,7 +738,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Buy the loader, skip the console",
-        text: "Private Rob Run cheats with ESP and aim assist ship via secure checkout at buyrobruncheats.org.",
+        text: "Private Rob Run cheats with ESP and aim assist ship via secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "Any third-party software carries ban risk—check the status banner before every session." },
@@ -785,7 +785,7 @@ export const blogPosts: BlogPostFull[] = [
     date: "Aug 16, 2026",
     readTime: "5 min read",
     body: [
-      { type: 'p', text: "[Lite](/products/robrun-cheat/) and [Pro](/products/robrun-cheat/) are the two most popular tiers at buyrobruncheats.org. Lite is awareness—ESP, map overlay and FOV. Pro adds aim assist. Pick wrong and you either overpay or underpower your sessions; this page helps you buy once." },
+      { type: 'p', text: "[Lite](/products/robrun-cheat/) and [Pro](/products/robrun-cheat/) are the two most popular tiers at buyrobruncheats.net. Lite is awareness—ESP, map overlay and FOV. Pro adds aim assist. Pick wrong and you either overpay or underpower your sessions; this page helps you buy once." },
       { type: 'p', text: "You have solid mechanics but lose fights you never see coming. You want the simplest, lowest-footprint way into Rob Run cheats, or you stream occasionally. Lite offers player ESP, player ESP, map overlay, FOV hack and a stream-proof overlay." },
       { type: 'h2', text: "Buy Pro if" },
       { type: 'p', text: "You street-duel or objective scramble often and want Aimbot, Soft Aim, Target select, Timed shot helper and Shot timing assist. Pro includes every Lite module, so you keep full awareness." },
@@ -814,7 +814,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Compare Lite and Pro",
-        text: "Choose your tier and get access through secure checkout at buyrobruncheats.org.",
+        text: "Choose your tier and get access through secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "Next: [side-by-side Lite and Pro pricing](/products/robrun-cheat/) → [pay for Lite or Pro now](/go/robrun/). Or review all modules in the [features guide](/blog/features/)." },
@@ -941,7 +941,7 @@ export const blogPosts: BlogPostFull[] = [
     readTime: "8 min read",
     author: "Rob Run Cheats Editorial",
     body: [
-      { type: 'p', text: "Hold the aim key and a ROB RUN aimbot reads player positions from memory and pulls your aim to a chosen bone. [Pro and Elite](/products/robrun-cheat/) on buyrobruncheats.org ship soft aim / aimbot with bone select, FOV, smoothing, visibility checks and show-target—full detail in [Bones, FOV, Silent Aim & Magic Bullet](/blog/robrun-aimbot-silent-magic-bullet/)." },
+      { type: 'p', text: "Hold the aim key and a ROB RUN aimbot reads player positions from memory and pulls your aim to a chosen bone. [Pro and Elite](/products/robrun-cheat/) on buyrobruncheats.net ship soft aim / aimbot with bone select, FOV, smoothing, visibility checks and show-target—full detail in [Bones, FOV, Silent Aim & Magic Bullet](/blog/robrun-aimbot-silent-magic-bullet/)." },
       { type: 'h2', text: "Bone choice matters" },
       { type: 'p', text: "In close-range ROB RUN fights, SMG and shotgun sprays often miss a bobbing head hitbox. Chest locks track more reliably while you strafe, drive, or peek alleys—especially before you have a clean optic sight picture." },
       { type: 'h2', text: "What Pro aim modules include" },
@@ -978,7 +978,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Get ROB RUN aimbot access",
-        text: "Soft aim and silent aim on Pro/Elite—secure checkout at buyrobruncheats.org.",
+        text: "Soft aim and silent aim on Pro/Elite—secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "Also: [loot aim](/blog/robrun-loot-aim/) · [Lite vs Pro](/blog/lite-vs-pro/). No setting is ban-proof." },
@@ -1026,7 +1026,7 @@ export const blogPosts: BlogPostFull[] = [
     readTime: "7 min read",
     author: "Rob Run Cheats Editorial",
     body: [
-      { type: 'p', text: "ROB RUN ESP draws player info through walls—what most players call a wallhack. Lite on buyrobruncheats.org is built for awareness first. Longer walkthrough: [ESP & wallhack guide](/blog/robrun-esp-wallhack/)." },
+      { type: 'p', text: "ROB RUN ESP draws player info through walls—what most players call a wallhack. Lite on buyrobruncheats.net is built for awareness first. Longer walkthrough: [ESP & wallhack guide](/blog/robrun-esp-wallhack/)." },
       { type: 'h2', text: "What Lite gives you" },
       { type: 'table', headers: ["Feature", "Included", "Notes"], rows: [
         ["Box & skeleton", "Yes", "Position and facing"],
@@ -1065,7 +1065,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Get ESP and map overlay",
-        text: "Lite includes ROB RUN ESP, wallhack readouts and map overlay—checkout at buyrobruncheats.org.",
+        text: "Lite includes ROB RUN ESP, wallhack readouts and map overlay—checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "[Browse products](/products/robrun-cheat/) → follow the [patch checklist](/blog/patch-day/) after updates." },
@@ -1140,7 +1140,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Tune FOV on Rob Run Cheat",
-        text: "Compare tiers and unlock portal presets at buyrobruncheats.org.",
+        text: "Compare tiers and unlock portal presets at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "Any third-party modification carries risk. Check the status banner first." },
@@ -1207,7 +1207,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Get Elite (includes Skin unlock)",
-        text: "Preview character skins and cosmetics locally with the Elite suite—secure checkout at buyrobruncheats.org.",
+        text: "Preview character skins and cosmetics locally with the Elite suite—secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "Compare the full catalog on the [products hub](/products/robrun-cheat/). Skin unlock is third-party software and carries ban risk; check the status banner first." },
@@ -1257,7 +1257,7 @@ export const blogPosts: BlogPostFull[] = [
       { type: 'p', text: "ROB RUN and Easy Anti-Cheat update often, especially around the monthly major patch. If you are about to buy, patch day matters: you want a build that is verified, not one that is catching up. This patch checklist covers what to check before checkout and how to launch safely afterward." },
       { type: 'h2', text: "Before you buy" },
       { type: 'ul', items: [
-        "Read the live status banner on buyrobruncheats.org and the Discord #status channel.",
+        "Read the live status banner on buyrobruncheats.net and the Discord #status channel.",
         "Green means online; updating, testing or detected means wait.",
         "Decide your tier first with [Lite vs Pro](/blog/lite-vs-pro/) so you buy once.",
         "Consider Elite if priority patch delivery matters to you.",
@@ -1299,7 +1299,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Status green? Get access",
-        text: "Check the live status, then check out securely at buyrobruncheats.org.",
+        text: "Check the live status, then check out securely at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "No checklist removes risk. If something feels off, stop and review status notes first." },
@@ -1367,7 +1367,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Buy HWID Spoofer",
-        text: "Fix hardware flags—secure checkout at buyrobruncheats.org.",
+        text: "Fix hardware flags—secure checkout at buyrobruncheats.net.",
         href: "/go/hwid-spoofer/",
       },
       { type: 'p', text: "Any recovery tool carries risk and offers no guarantees. Use only official portal downloads." },
@@ -1414,7 +1414,7 @@ export const blogPosts: BlogPostFull[] = [
     date: "Aug 12, 2026",
     readTime: "5 min read",
     body: [
-      { type: 'p', text: "This buy guide walks checkout safely: use the official site, secure payment and the operator portal—not random Discord links. Every step from choosing Lite, Pro or Elite to first launch lives at [buyrobruncheats.org](/products/robrun-cheat/)." },
+      { type: 'p', text: "This buy guide walks checkout safely: use the official site, secure payment and the operator portal—not random Discord links. Every step from choosing Lite, Pro or Elite to first launch lives at [buyrobruncheats.net](/products/robrun-cheat/)." },
       { type: 'p', text: "ROB RUN on Windows via Steam, Windows 10 or 11 64-bit. There is no console, macOS or Linux version. Every tier uses the same external loader; the tier gates modules in the portal." },
       { type: 'h2', text: "Step 1: Compare tiers" },
       { type: 'table', headers: ["Tier","Core modules","Buy if"], rows: [
@@ -1436,7 +1436,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Choose your tier",
-        text: "Lite, Pro and Elite ship through secure checkout at buyrobruncheats.org.",
+        text: "Lite, Pro and Elite ship through secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "[Open the tier comparison hub](/products/robrun-cheat/) → [Start Lite Pro or Elite checkout](/go/robrun/). Software for ROB RUN carries ban risk; read the terms and live status before you buy." },
@@ -1521,7 +1521,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Get Pro bone profiles",
-        text: "Per-weapon bone select on Rob Run Cheats—secure checkout at buyrobruncheats.org.",
+        text: "Per-weapon bone select on Rob Run Cheats—secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "Treat every value as a starting point; aim assist carries ban risk." },
@@ -1638,7 +1638,7 @@ export const blogPosts: BlogPostFull[] = [
     date: "Aug 11, 2026",
     readTime: "7 min read",
     body: [
-      { type: 'p', text: "\"External\" means the cheat runs as its own process next to ROB RUN rather than inside it. It is the architecture behind [Rob Run Cheats at buyrobruncheats.org](/products/robrun-cheat/). This page explains why that matters when you decide where to buy." },
+      { type: 'p', text: "\"External\" means the cheat runs as its own process next to ROB RUN rather than inside it. It is the architecture behind [Rob Run Cheats at buyrobruncheats.net](/products/robrun-cheat/). This page explains why that matters when you decide where to buy." },
       { type: 'table', headers: ["Factor","Private external loader","Free public tools"], rows: [
         ["Delivery","Operator portal after checkout","Random links"],
         ["Updates","Maintained against ROB RUN and ROB RUN patches","Often stale"],
@@ -1679,7 +1679,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Get the external suite",
-        text: "Private external Rob Run cheats with cloud config sync—secure checkout at buyrobruncheats.org.",
+        text: "Private external Rob Run cheats with cloud config sync—secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "See the [features guide](/blog/features/), then [inspect external loader tiers](/products/robrun-cheat/) and [buy the external suite](/go/robrun/). No architecture eliminates ban risk." },
@@ -1759,7 +1759,7 @@ export const blogPosts: BlogPostFull[] = [
       {
         type: 'cta',
         title: "Stream with confidence",
-        text: "Stream Proof overlay on every tier—secure checkout at buyrobruncheats.org.",
+        text: "Stream Proof overlay on every tier—secure checkout at buyrobruncheats.net.",
         href: "/go/robrun/",
       },
       { type: 'p', text: "[Creator-ready tier overview](/products/robrun-cheat/) → [Stream-proof suite checkout](/go/robrun/). Streaming with cheats still carries ban risk, since viewers can report what they see." },

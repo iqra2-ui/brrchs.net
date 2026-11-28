@@ -52,14 +52,14 @@ function linkify(text: string): string {
       return `<a href="${normalized}">${label}</a>`;
     })
     .replace(
-      /(https:\/\/(?:(?:www\.)?(?:robrun-hacks\.org|robrun-hacks\.net|robrun-cheats\.com|robruncheat\.net|buyrobruncheats\.org))[^\s.,;)]*)/g,
+      /(https:\/\/(?:(?:www\.)?(?:robrun-hacks\.org|robrun-hacks\.net|robrun-cheats\.com|robruncheat\.net|buyrobruncheats\.org|buyrobruncheats\.net))[^\s.,;)]*)/g,
       (_match, url: string) => {
         const path = url.replace(
-          /^https:\/\/(?:www\.)?(?:robrun-hacks\.org|robrun-hacks\.net|robrun-cheats\.com|robruncheat\.net|buyrobruncheats\.org)/,
+          /^https:\/\/(?:www\.)?(?:robrun-hacks\.org|robrun-hacks\.net|robrun-cheats\.com|robruncheat\.net|buyrobruncheats\.org|buyrobruncheats\.net)/,
           '',
         );
         const normalized = normalizeInternalPath(path);
-        const href = normalized.startsWith('http') ? normalized : `https://buyrobruncheats.org${normalized}`;
+        const href = normalized.startsWith('http') ? normalized : `https://buyrobruncheats.net${normalized}`;
         return `<a href="${href}">${url}</a>`;
       },
     );
@@ -134,7 +134,7 @@ const jsonLd = [
               class="w-full object-cover"
             />
             <figcaption class="sr-only">
-              {post.imageAlt ?? `Rob Run cheats gameplay screenshot for ${post.title}. Shop Lite, Pro or Elite at buyrobruncheats.org.`}
+              {post.imageAlt ?? `Rob Run cheats gameplay screenshot for ${post.title}. Shop Lite, Pro or Elite at buyrobruncheats.net.`}
             </figcaption>
           </figure>
 

@@ -114,7 +114,7 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: '01',
     title: 'Review current status',
-    desc: 'Check the live status banner on buyrobruncheats.org and Discord #status before purchase—especially after a ROB RUN patch or client update.',
+    desc: 'Check the live status banner on buyrobruncheats.net and Discord #status before purchase—especially after a ROB RUN patch or client update.',
   },
   {
     num: '02',
@@ -141,7 +141,7 @@ function acquisitionFor(productName: string): ProductAcquisition {
 }
 
 const sharedGoodToKnow =
-  'ROB RUN and Easy Anti-Cheat receive frequent updates, especially on major ROB RUN patch days. Confirm module availability on the live status panel at buyrobruncheats.org before you purchase or launch. Overlay behavior may differ between Open World, Heists, PvP and Free Roam after patches.';
+  'ROB RUN and Easy Anti-Cheat receive frequent updates, especially on major ROB RUN patch days. Confirm module availability on the live status panel at buyrobruncheats.net before you purchase or launch. Overlay behavior may differ between Open World, Heists, PvP and Free Roam after patches.';
 
 const sharedLimitations =
   'Third-party software in ROB RUN can violate Steam and ROB RUN Terms of Service and lead to game bans, online bans or account action. You use this software at your own risk. Compatibility and availability can change after game, Easy Anti-Cheat, or Windows updates without notice.';
@@ -306,7 +306,7 @@ const tierBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'Recommended pairing' },
     {
       type: 'p',
-      text: 'Pro is the most popular tier at buyrobruncheats.org—enough combat assist for busy Open World and Heists queues without Elite slot limits. Pair with our soft aim guide in the blog before your first session.',
+      text: 'Pro is the most popular tier at buyrobruncheats.net—enough combat assist for busy Open World and Heists queues without Elite slot limits. Pair with our soft aim guide in the blog before your first session.',
     },
   ],
   elite: [
@@ -415,7 +415,7 @@ const productContent: Record<
       title: 'Built around a clear ROB RUN awareness workflow',
       paragraphs: [
         'ROB RUN Lite focuses on player ESP, player & NPC outlines, map markers, opponent map and FOV changer—everything you need to read the match and find space without soft aim automation. Modules are grouped in the portal so you can tune distance, colors, and stream-proof mode before you queue.',
-        'Lite is the entry path for Open World, Heists and street fights players who want awareness with minimal report risk. No soft aim, no automation helpers—just readable overlays maintained every patch at buyrobruncheats.org.',
+        'Lite is the entry path for Open World, Heists and street fights players who want awareness with minimal report risk. No soft aim, no automation helpers—just readable overlays maintained every patch at buyrobruncheats.net.',
       ],
     },
   },
@@ -476,7 +476,7 @@ const productContent: Record<
       title: 'Built around a full ROB RUN operator workflow',
       paragraphs: [
         'Elite tier is the top match package on this site—every Lite and Pro module plus banks & roulette markers, roulette HUD helpers, loot farm tools, skin unlock, priority patch delivery and the full ESP suite.',
-        'Banks and roulette toggles mark cash spots and table locations; the roulette HUD shows phase, timer, winning number and last-results history with optional betting helpers. Elite slots are limited so patch cycles stay fast. Check the status banner on buyrobruncheats.org before purchase.',
+        'Banks and roulette toggles mark cash spots and table locations; the roulette HUD shows phase, timer, winning number and last-results history with optional betting helpers. Elite slots are limited so patch cycles stay fast. Check the status banner on buyrobruncheats.net before purchase.',
       ],
     },
   },
@@ -508,7 +508,7 @@ const productContent: Record<
       title: 'Built around a clear hardware recovery workflow',
       paragraphs: [
         'This ROB RUN HWID spoofer helps players recover when Easy Anti-Cheat flags PC hardware but the Steam account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.',
-        'Use this path when fresh accounts fail instantly on one machine but work elsewhere—not for account-only bans. After spoofing, load a conservative cheat profile from buyrobruncheats.org before joining a match.',
+        'Use this path when fresh accounts fail instantly on one machine but work elsewhere—not for account-only bans. After spoofing, load a conservative cheat profile from buyrobruncheats.net before joining a match.',
       ],
     },
   },
@@ -519,7 +519,7 @@ const productContent: Record<
     limitations:
       'UGC does not guarantee account restoration. Results vary by case type. Permanent game bans may require a new account path instead of appeal.',
     systemRequirements: [
-      { icon: 'reqMailOrder', text: 'Order email used at checkout on buyrobruncheats.org.' },
+      { icon: 'reqMailOrder', text: 'Order email used at checkout on buyrobruncheats.net.' },
       { icon: 'reqShieldAccount', text: 'Account details and ban or restriction notification if available.' },
       { icon: 'reqWifiPortal', text: 'Internet access for Discord support and case dashboard.' },
     ],

@@ -1,9 +1,11 @@
 ---
 import '../styles/product-cheat-page.css';
 import { t } from '../i18n';
-import { shopCards } from '../data/products';
+import { shopCards, productHub } from '../data/products';
 import SectionHeader from './SectionHeader.astro';
 import CatalogCard from './CatalogCard.astro';
+import Icon from './icons/Icon.astro';
+import { Button } from '@/components/starwind/button';
 
 const s = t.products;
 ---
@@ -27,6 +29,19 @@ const s = t.products;
           />
         ))
       }
+    </div>
+
+    <div class="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
+      <Button as="a" href={productHub.path} variant="outline" size="sm">
+        Browse all products
+        <Icon name="arrowRight" size={16} />
+      </Button>
+      <a href="/products/robrun-cheat/utilities/" class="text-sm font-medium text-primary hover:underline">
+        Compare Spoofer, UGC, Skin Changer &amp; Cloud DMA
+      </a>
+      <a href="/blog/buy-guide/" class="text-sm font-medium text-muted-foreground hover:text-primary hover:underline">
+        How to buy guide
+      </a>
     </div>
   </div>
 </section>
