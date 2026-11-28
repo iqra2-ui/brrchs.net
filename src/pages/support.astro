@@ -1,0 +1,70 @@
+---
+import '../styles/support-stay.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { t } from '../i18n';
+import { resolvePageSeo } from '../config/seo';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ContactSupportSection from '../components/ContactSupportSection.astro';
+import SeoRelatedLinks from '../components/SeoRelatedLinks.astro';
+import Icon from '../components/icons/Icon.astro';
+import type { IconName } from '../components/icons/types';
+import { breadcrumbSchema, organizationSchema, webPageSchema } from '../utils/schema';
+
+const seo = resolvePageSeo('/support/');
+const stay = t.support.stay;
+---
+
+<BaseLayout
+  title={seo.title}
+  description={seo.description}
+  jsonLd={[
+    organizationSchema(),
+    webPageSchema({
+      name: t.support.title,
+      description: t.support.subtitle,
+      url: '/support/',
+    }),
+    breadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Support', path: '/support/' },
+    ]),
+  ]}
+>
+  <div class="mx-auto max-w-6xl px-5 pt-8 md:pt-10">
+    <Breadcrumbs
+      items={[
+        { name: 'Home', path: '/' },
+        { name: 'Support', path: '/support/' },
+      ]}
+    />
+  </div>
+  <ContactSupportSection titleId="support-page-title" />
+
+  <section class="support-stay" aria-labelledby="support-stay-title">
+    <div class="support-stay__inner">
+      <header class="support-stay__header">
+        <span class="support-stay__header-icon" aria-hidden="true">
+          <Icon name="shield" size={18} />
+        </span>
+        <h2 id="support-stay-title" class="support-stay__title">{stay.title}</h2>
+      </header>
+
+      <ul class="support-stay__grid">
+        {
+          stay.cards.map((card) => (
+            <li class="support-stay__card">
+              <span class="support-stay__card-icon" aria-hidden="true">
+                <Icon name={card.icon as IconName} size={20} />
+              </span>
+              <p class="support-stay__stat">{card.stat}</p>
+              <h3 class="support-stay__card-title">{card.title}</h3>
+              <p class="support-stay__card-desc">{card.desc}</p>
+            </li>
+          ))
+        }
+      </ul>
+
+      <SeoRelatedLinks />
+    </div>
+  </section>
+</BaseLayout>
